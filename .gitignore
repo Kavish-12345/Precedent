@@ -1,0 +1,34 @@
+# Environment variables (contains DB credentials — never commit)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Model cache (Xenova downloads models here)
+.cache/
+models/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts (relevant later for Lambda packaging)
+dist/
+build/
+*.zip
+
+# dotenvx keys (if using encrypted .env)
+.env.keys
